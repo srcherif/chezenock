@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chez ENOCK,Decouvrez le vrai gôut des bonnes choses!.</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header>
+        <nav class="container">
+            <div class="logo"><img src="image/logo.jpg" alt="logo" class="image"> Chez ENOCK</div>
+            <ul class="nav-links">
+                <li><a href="#accueil">Accueil</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <section id="accueil" class="hero">
+        <div class="floating-icon">🌭😋🎉</div>
+        <div class="floating-icon">🥗</div>
+        <div class="floating-icon">🍗😍</div>
+        <div class="floating-icon">🍟😎</div>
+        <div class="floating-icon">🥤</div>
+        <div class="container">
+            <h1>Bienvenu Chez ENOCK</h1>
+            <p> Le meilleur Attiéké-drôme de la ville ! Venez découvrir le vrai gôut des bonnes choses,douceur et saveur garanties</p>
+            <a href="#menu" class="cta-button">Découvrir le Menu 🍽️</a>
+        </div>
+    </section>
+    <section id="menu" class="menu-section">
+        <div class="container">
+            <h2 class="section-title">Notre Menu Délicieux🍴</h2>
+            <div class="menu-grid">
+                <div class="menu-item">
+                    <div class="menu-item-image"></div>
+                    <div class="menu-item-content">
+                        <h3>Attiéké Ordinaire 1</h3>
+                        <p>Attiéké ,Poisson ,Crudité ,Mayo.</p>
+                        <div class="price">500 FCFA</div>
+                        <button class="add-to-cart" onclick="addToCart('Attiéké Ordinaire 1', 500)">Ajouter au panier</button>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-image"></div>
+                    <div class="menu-item-content">
+                        <h3>Attiéké Ordinaire 2</h3>
+                        <p>Attiéké, Viande, Crudité, Mayo.</p>
+                        <div class="price">500 FCFA</div>
+                        <button class="add-to-cart" onclick="addToCart('Attiéké Ordinaire 2', 500)">Ajouter au panier</button>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-image"></div>
+                    <div class="menu-item-content">
+                        <h3>Attiéké Ordinaire 3</h3>
+                        <p>Attiéké, Poisson, Crudité, Mayo, Frite / Alloco.</p>
+                        <div class="price">700 FCFA</div>
+                        <button class="add-to-cart" onclick="addToCart('Attiéké Ordinaire 3', 700)">Ajouter au panier</button>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-image"></div>
+                    <div class="menu-item-content">
+                        <h3>Attiéké Classique</h3>
+                        <p>Attiéké, Poisson thon, Crudité, Mayo.</p>
+                        <div class="price">1,000 FCFA</div>
+                        <button class="add-to-cart" onclick="addToCart('Attiéké Classique', 1000)">Ajouter au panier</button>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-image"></div>
+                    <div class="menu-item-content">
+                        <h3>Attiéké Special</h3>
+                        <p>Attiéké, Poisson carpe, Crudité, Mayo.</p>
+                        <div class="price">1,300 FCFA</div>
+                        <button class="add-to-cart" onclick="addToCart('Attiéké Special', 1300)">Ajouter au panier</button>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-image"></div>
+                    <div class="menu-item-content">
+                        <h3>Attiéké Royal </h3>
+                        <p>Attiéké, 1/4 Poulet, Crudité, Mayo.</p>
+                        <div class="price">1,300 FCFA</div>
+                        <button class="add-to-cart" onclick="addToCart('Attiéké Royal', 1300)">Ajouter au panier</button>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-image"></div>
+                    <div class="menu-item-content">
+                        <h3>Boxe Ordinaire</h3>
+                        <p>Frite / Alloco, Saucisse, Sauce BBQ / Sauce ranch.</p>
+                        <div class="price">1,000FCFA</div>
+                        <button class="add-to-cart" onclick="addToCart('Boxe Ordinaire', 1000)">Ajouter au panier</button>
+                    </div>
+                </div>  
+                <div class="menu-item">
+                    <div class="menu-item-image"></div>
+                    <div class="menu-item-content">
+                        <h3>Boxe Classique</h3>
+                        <p>Frite / Alloco, Poisson / Viande, Saucisse, Sauce ranch crémeuse / Sauce BBQ.</p>
+                        <div class="price">1,500 FCFA</div>
+                        <button class="add-to-cart" onclick="addToCart('Boxe Classique', 15000)">Ajouter au panier</button>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-image"></div>
+                    <div class="menu-item-content">
+                        <h3>Boxe Spetial</h3>
+                        <p>Frite, Saucisse / Alloco, Poisson carpe, Sauce ranch crémeuse.</p>
+                        <div class="price">1,500 FCFA</div>
+                        <button class="add-to-cart" onclick="addToCart('Boxe Spetial', 2000)">Ajouter au panier</button>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-image"></div>
+                    <div class="menu-item-content">
+                        <h3>Boxe Royal </h3>
+                        <p>Frite, Saucisse / Alloco, 1/4 Poulet,Sauce ranch crémeuse.</p>
+                        <div class="price">1,500 FCFA</div>
+                        <button class="add-to-cart" onclick="addToCart('Boxe Royal', 2000)">Ajouter au panier</button>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-image"></div>
+                    <div class="menu-item-content">
+                        <h3>Salade Ordinaire</h3>
+                        <p>Salade, Crudité , Mayo.</p>
+                        <div class="price">500 FCFA</div>
+                        <button class="add-to-cart" onclick="addToCart('Salade Ordinaire', 500)">Ajouter au panier</button>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-image"></div>
+                    <div class="menu-item-content">
+                        <h3>Salade Classique</h3> 
+                        <p>salade, Viande / Poisson, Crudité, Sauce ranch crémeuse.</p>
+                        <div class="price">1,000 FCFA</div>
+                        <button class="add-to-cart" onclick="addToCart('Salade Classic', 1000)">Ajouter au panier</button>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-image"></div>
+                    <div class="menu-item-content">
+                        <h3>Salade Vegetarienne</h3>
+                        <p>Salade, Frite / Alloco, Crudité, Sauce ranch crémeuse.</p>
+                        <div class="price">1,000 FCFA</div>
+                        <button class="add-to-cart" onclick="addToCart('Salade Vegetarienne', 1000)">Ajouter au panier</button>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-image"></div>
+                    <div class="menu-item-content">
+                        <h3>Salade César</h3>
+                        <p>Salade, Poulet, Sauce ranch crémeuse, Saucisse, Frite / Alloco.</p>
+                        <div class="price">2,500FCFA</div>
+                        <button class="add-to-cart" onclick="addToCart('Salade César', 2500)">Ajouter au panier</button>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-image"></div>
+                    <div class="menu-item-content">
+                        <h3>Salade Special</h3>
+                        <p>Salade, Poisson carpe, Frite / Alloco, Sauce ranch crémeuse.</p>
+                        <div class="price">2,000FCFA</div>
+                        <button class="add-to-cart" onclick="addToCart('Salade César', 2000)">Ajouter au panier</button>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-image"></div>
+                    <div class="menu-item-content">
+                        <h3>Salade Royal</h3>
+                        <p>Salade, Frite / Alloco, Poulet, Sauce ranch crémeuse. </p>
+                        <div class="price">2,000FCFA</div>
+                        <button class="add-to-cart" onclick="addToCart('Salade Royal', 2000)">Ajouter au panier</button>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-image"></div>
+                    <div class="menu-item-content">
+                        <h3>Boissons Fraîches</h3>
+                        <p>Coca, Sprite, Fanta, Eau minérale, Jus de fruits frais.</p>
+                        <div class="price">500 FCFA</div>
+                        <button class="add-to-cart" onclick="addToCart('Boisson', 500)">Ajouter au panier</button>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-image"></div>
+                    <div class="menu-item-content">
+                        <h3>Attiéké + Foie</h3><h5>(Menu sur Commande)</h5><br>
+                        <p>Attiéké, Foie, Crudité, Sauce ranch crémeuse,(...).</p>
+                        <div class="price">1,500 FCFA</div>
+                        <button class="add-to-cart" onclick="addToCart('Attiéké + Foie', 1500)">Ajouter au panier</button>
+                    </div>
+                </div><div class="menu-item">
+                    <div class="menu-item-image"></div>
+                    <div class="menu-item-content">
+                        <h3>Attiéké + Gésier</h3><h5>(Menu sur Commande)</h5><br>
+                        <p>Attiéké, Gésier, Crudité, Sauce ranch crémeuse ,(...).</p>
+                        <div class="price">1,500 FCFA</div>
+                        <button class="add-to-cart" onclick="addToCart('Attiéké + Gésier', 1500)">Ajouter au panier</button>
+                    </div>
+                </div><div class="menu-item">
+                    <div class="menu-item-image"></div>
+                    <div class="menu-item-content">
+                        <h3>Attiéké BOSS</h3><h5>(Menu sur Commande)</h5><br>
+                        <p>Attiéké, Carpe braiser (entière), Salade, Crudité, Sauce ranch crémeuse ,(...).</p>
+                        <div class="price">3,000 FCFA</div>
+                        <button class="add-to-cart" onclick="addToCart('Athieké + Carpe + Salade', 3000)">Ajouter au panier</button>
+                    </div>
+                </div><div class="menu-item">
+                    <div class="menu-item-image"></div>
+                    <div class="menu-item-content">
+                        <h3>Divers</h3><h5>(Menu sur Commande)</h5><br>
+                        <p>Placali,Soupe,Donkounou,Foutou,Tô,Riz,(...).</p>
+                        <div class="price">700 FCFA</div>
+                        <button class="add-to-cart" onclick="addToCart('Divers', 700)">Ajouter au panier</button>
+                    </div>
+                </div>
+            </div><br>
+            <p class="suplement">Suplements:1 Saucisse à 500FCFA, un plat de Frite / Alloco à 500FCFA , les brochèttes sont à 200f.</p><br><br>
+            <p class="capture">N'oublier pas d'effectuer le payement et d'envoyer la capture pour plus de securité au +226 75778278  </p>
+            <h3 class="code-om">*144*3*5582145*MONTANT# <br>Au nom de Mamadou Manko KONATE</h3><br><br><br>
+            <h2 class="remerciement">Merci!! pour votre fidelité 🫵🙏</h2>
+        </div>
+    </section>
+    <button class="cart-toggle" onclick="toggleCart()">
+        🛒
+        <span class="cart-count" id="cartCount">0</span>
+    </button>
+    <div class="cart-section" id="cartSection">
+        <div class="cart-header">
+            <h3>Mon Panier 🛒</h3>
+            <button class="close-cart" onclick="toggleCart()">✕</button>
+        </div>
+        <div id="cartItems"></div>
+        <div class="cart-total" id="cartTotal">Total: 0 FCFA</div>
+        <button class="checkout-btn" onclick="checkout()">Commander sur WhatsApp 📱</button><br><br>
+        <p class="capture">N'oublier pas d'effectuer le payement et d'envoyer la capture pour plus de securité au +226 75-77-82-78 </p>
+        <h3 class="code-om">*144*3*5582145*MONTANT#</h3><br><br><br>
+        <h1 class="remerciement">BON APPETIT 😍!!</h1>
+    </div>
+    <footer id="contact">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Contact 📞</h3>
+                    <p>Téléphone: +226 60351041</p>
+                    <p>WhatsApp: +226 75778278</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Horaires ⏰</h3>
+                    <p>Lun-Sam: 10h00 - 01h00</p>
+                    <p>Dimanches:11h00 - 23h45</p>
+                    <p>Livraison disponible à vos frais et <b class="color">40% OFF</b> pour un achat plus de <b class="color">2000FCFA</b>.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Localisation 📍</h3>
+                    <p>BOLOMAKOTE juste à coté du CSAO (Ex UCAO)</p>
+                    <p>Hauts-Bassins, Burkina Faso</p>
+                    <p>Pour plus de precision voici la Localisation Directe <a href="https://maps.app.goo.gl/agS5DW4tuUNV6URB9?g_st=aw" class="color">Localiser Chez ENOCK</a></p>
+                </div>
+            </div>
+            <p>&copy; 2025 Chez ENOCK. Tous droits réservés. 😍</p><br>
+        </div>
+        <small>Toi aussi tu rêves d'avoir un site web pour ton entreprise que sa soit petite ou grande n'hesite pas à me contacter au +226 05371254 ou au +226 70748412.</small>
+    </footer>
+</body>
+</html>
